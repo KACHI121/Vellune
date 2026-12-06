@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose an improvement to Vellune.
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What task is difficult or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the workflow and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Privacy, permission, and platform impact
+      description: Explain any new data, network, permissions, codecs, or desktop dependencies.
+    validations:
+      required: true

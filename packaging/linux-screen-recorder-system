@@ -1,0 +1,6 @@
+#!/bin/sh
+
+set -eu
+
+export PYTHONPATH="/usr/lib/linux-screen-recorder${PYTHONPATH:+:${PYTHONPATH}}"
+exec python3 -m screen_recorder.main "$@"

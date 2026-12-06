@@ -1,0 +1,26 @@
+app-id: io.github.kachi.LinuxScreenRecorder
+runtime: org.kde.Platform
+runtime-version: '6.11'
+sdk: org.kde.Sdk
+base: com.riverbankcomputing.PyQt.BaseApp
+base-version: '6.11'
+command: linux-screen-recorder
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+  - --filesystem=xdg-videos
+  - --talk-name=org.freedesktop.portal.Desktop
+modules:
+  - name: linux-screen-recorder
+    buildsystem: simple
+    build-commands:
+      - pip3 install --no-build-isolation --prefix=/app .
+      - install -Dm644 packaging/linux-screen-recorder.desktop /app/share/applications/io.github.kachi.LinuxScreenRecorder.desktop
+      - sed -i 's/^Icon=.*/Icon=io.github.kachi.LinuxScreenRecorder/' /app/share/applications/io.github.kachi.LinuxScreenRecorder.desktop
+      - install -Dm644 packaging/linux-screen-recorder.svg /app/share/icons/hicolor/scalable/apps/io.github.kachi.LinuxScreenRecorder.svg
+    sources:
+      - type: dir
+        path: ../..

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linux-screen-recorder"
+version = "0.1.0"
+description = "Vellune — local-first Linux screen recorder"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "KACHI121" }]
+requires-python = ">=3.11"
+
+[tool.setuptools.package-data]
+screen_recorder = ["assets/*.svg"]
+
+[project.scripts]
+linux-screen-recorder = "screen_recorder.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "app"}
+
+[tool.setuptools.packages.find]
+where = ["app"]

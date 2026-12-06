@@ -1,0 +1,8 @@
+#!/bin/sh
+
+set -eu
+
+data_root="${XDG_DATA_HOME:-${HOME}/.local/share}"
+app_root="${data_root}/linux-screen-recorder"
+export PYTHONPATH="${app_root}${PYTHONPATH:+:${PYTHONPATH}}"
+exec python3 -m screen_recorder.main "$@"

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Vellune Signal</title>
+  <path fill="#000" d="M38 64c0-14.359 11.641-26 26-26h30v38H76v104h18v38H64c-14.359 0-26-11.641-26-26V64Zm180 0c0-14.359-11.641-26-26-26h-30v38h18v104h-18v38h30c14.359 0 26-11.641 26-26V64Z"/>
+  <path fill="#000" d="M101 38h54v38h-54V38Zm0 142h54v38h-54v-38Z"/>
+  <path fill="#000" d="M109 84h38v88h-38V84Z"/>
+  <path fill="#fff" d="M96 128h64v26H96v-26Z"/>
+</svg>

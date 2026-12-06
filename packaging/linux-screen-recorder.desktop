@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Vellune
+Comment=Record one or more displays with local audio choices
+Exec=linux-screen-recorder
+TryExec=linux-screen-recorder
+Icon=linux-screen-recorder
+Terminal=false
+Type=Application
+Categories=AudioVideo;
+StartupNotify=true
